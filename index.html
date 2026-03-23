@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>BYEBYEBLOAT.COM | C9 Wellness Journey</title>
-  <meta name="description" content="SAY GOODBYE TO BLOATING AND HELLO TO CONFIDENCE. Join Estelita's C9 wellness journey for digestive support, renewed energy, and confidence.">
+  <title>BYEBYEBLOAT.COM | Professional C9 Wellness Support</title>
+  <meta name="description" content="Supportive C9 wellness guidance with Estelita for adults seeking digestive comfort, renewed energy, and greater confidence.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -15,14 +15,23 @@
     <div class="container nav-wrap">
       <a href="#top" class="brand">
         <img src="img/logo.webp" alt="C9 logo" class="brand-logo">
-        <span>BYEBYEBLOAT.COM</span>
+        <div class="brand-copy">
+          <span>BYEBYEBLOAT.COM</span>
+          <small>C9 Wellness Support</small>
+        </div>
       </a>
+
       <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">Menu</button>
-      <nav class="site-nav" id="siteNav">
-        <div class="header-cta">
-          <a href="#c9" class="header-cta-link">Start C9</a>
-          <a href="#contact" class="header-cta-link">Message Me</a>
-          <a href="https://thealoeveraco.shop/BiwySlsi" class="header-cta-link" target="_blank" rel="noopener noreferrer">SHOP HERE</a>
+
+      <nav class="site-nav" id="siteNav" aria-label="Primary navigation">
+        <a href="#story" class="nav-link">About</a>
+        <a href="#c9" class="nav-link">Program</a>
+        <a href="#benefits" class="nav-link">Benefits</a>
+        <a href="#testimonials" class="nav-link">Stories</a>
+        <a href="#contact" class="nav-link">Contact</a>
+        <div class="header-actions">
+          <a href="#contact" class="btn btn-secondary btn-sm">Book a Conversation</a>
+          <a href="https://thealoeveraco.shop/BiwySlsi" class="btn btn-sm" target="_blank" rel="noopener noreferrer">Shop C9</a>
         </div>
       </nav>
     </div>
@@ -31,30 +40,52 @@
   <main>
     <section class="hero section" id="home">
       <div class="container hero-grid">
-        <div class="hero-content reveal">
-          <p class="eyebrow">Wellness. Confidence. New Energy.</p>
-          <h1>SAY GOODBYE TO BLOATING AND HELLO TO CONFIDENCE.</h1>
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Guided C9 wellness support</p>
+          <h1>Feel lighter, calmer, and more confident with a guided C9 reset.</h1>
           <p class="hero-sub">
-            Help people feel lighter, healthier, and more confident through the C9 wellness journey.
+            Simple wellness support for adults dealing with bloating, low energy, and digestive discomfort.
           </p>
-          <p class="hero-intro">
-            If you are a woman or man, especially in your 40s and beyond, and your bloated stomach, low energy, and digestive discomfort are affecting how you feel each day, this page is for you.
-          </p>
+          <div class="cta-row">
+            <a href="#contact" class="btn">Start Your Reset</a>
+            <a href="#c9" class="btn btn-secondary">Explore the Program</a>
+          </div>
           <div class="hero-trust">
-            <span>Guided support by Estelita</span>
-            <span>Focused on wellness, not quick fixes</span>
-            <span>For men and women</span>
+            <span>Support from Estelita</span>
+            <span>Structured 9-day starting point</span>
+            <span>Wellness-focused guidance</span>
           </div>
         </div>
 
-        <div class="hero-media reveal">
-          <div class="hero-image-wrap hero-single">
-            <img class="hero-product-shot" src="img/c9.jpg" alt="C9 program product package">
-          </div>
-          <div class="hero-badge">
-            <strong>C9 Reset Journey</strong>
-            <span>Digestive support and confidence renewal</span>
-          </div>
+        <div class="hero-panel reveal">
+          <article class="coach-card">
+            <div class="coach-card-media">
+              <img src="img/img1.jpg" alt="Estelita wellness coach portrait">
+            </div>
+            <div class="coach-card-copy">
+              <p class="eyebrow eyebrow-soft">Your Wellness Guide</p>
+              <h2>Meet Estelita</h2>
+              <p>A supportive coach focused on comfort, confidence, and simple next steps.</p>
+            </div>
+          </article>
+
+          <article class="program-card">
+            <div class="program-card-head">
+              <div>
+                <p class="program-kicker">Featured Program</p>
+                <h3>C9 Reset Journey</h3>
+              </div>
+              <span class="program-duration">9 Days</span>
+            </div>
+            <div class="program-card-body">
+              <img src="img/c9.jpg" alt="C9 program package">
+              <ul class="mini-list">
+                <li>Lighter daily routine</li>
+                <li>Clear 9-day structure</li>
+                <li>Guided support</li>
+              </ul>
+            </div>
+          </article>
         </div>
       </div>
     </section>
@@ -62,81 +93,95 @@
     <section class="section section-muted" id="problem">
       <div class="container">
         <div class="section-head reveal">
-          <p class="eyebrow">You Are Not Alone</p>
-          <h2>The daily discomfort many adults quietly carry</h2>
-          <p>
-            Many adults experience a bloated stomach, slow metabolism, digestive discomfort, and low energy.
-            This problem is not only about appearance, it can affect confidence, comfort, and overall health.
-          </p>
+          <p class="eyebrow">Why People Reach Out</p>
+          <h2>Common signs that it may be time for a reset</h2>
+          <p>Small symptoms can quietly affect comfort, energy, and confidence.</p>
         </div>
 
         <div class="symptom-grid">
           <article class="card reveal">
-            <div class="icon-dot">1</div>
-            <h3>Bloated stomach</h3>
-            <p>That heavy, tight feeling that stays even after small meals.</p>
+            <div class="icon-dot">01</div>
+            <h3>Persistent bloating</h3>
+            <p>That heavy feeling that lingers through the day.</p>
           </article>
           <article class="card reveal">
-            <div class="icon-dot">2</div>
-            <h3>Low energy</h3>
-            <p>Feeling drained and unmotivated from morning to evening.</p>
+            <div class="icon-dot">02</div>
+            <h3>Low daily energy</h3>
+            <p>Feeling drained or sluggish more often than usual.</p>
           </article>
           <article class="card reveal">
-            <div class="icon-dot">3</div>
+            <div class="icon-dot">03</div>
             <h3>Digestive discomfort</h3>
-            <p>Frequent discomfort that affects your focus and comfort.</p>
+            <p>Discomfort that makes routines feel harder.</p>
           </article>
           <article class="card reveal">
-            <div class="icon-dot">4</div>
-            <h3>Slow metabolism</h3>
-            <p>Feeling like your body is no longer responding the same way.</p>
+            <div class="icon-dot">04</div>
+            <h3>Slow momentum</h3>
+            <p>Feeling stuck in habits that no longer work well.</p>
           </article>
           <article class="card reveal">
-            <div class="icon-dot">5</div>
-            <h3>Lost confidence</h3>
-            <p>Avoiding outfits, photos, or social moments because of discomfort.</p>
+            <div class="icon-dot">05</div>
+            <h3>Reduced confidence</h3>
+            <p>Not feeling fully comfortable in your own body.</p>
           </article>
         </div>
       </div>
     </section>
 
     <section class="section" id="story">
-      <div class="container split">
-        <div class="story-image reveal">
-          <img src="img/img1.jpg" alt="Estelita transformation and confidence journey">
-        </div>
+      <div class="container split story-layout">
         <div class="story-copy reveal">
-          <p class="eyebrow">Personal Story</p>
-          <h2>Meet Estelita</h2>
+          <p class="eyebrow">Estelita's Story</p>
+          <h2>Personal experience, shared with care.</h2>
           <p>
-            My name is Estelita, a wellness coach passionate about helping people improve their health and confidence.
-            Like many others, I experienced the discomfort of a bloated stomach and the frustration that comes with it.
-            It affected not only my physical comfort but also my confidence.
+            Estelita discovered C9 through her own wellness journey and now helps others begin with more clarity, support, and confidence.
           </p>
-          <p>
-            My life began to change when I discovered the C9 program. Through this journey, I experienced improvements in digestion, energy, and overall well-being.
-          </p>
-          <p>
-            Today, my mission is to guide both women and men, especially adults in their 40s and beyond, who want to feel lighter, healthier, and more confident in their bodies.
-          </p>
+        </div>
+
+        <div class="story-visual reveal">
+          <div class="story-image">
+            <img src="img/img1.jpg" alt="Estelita confidence and wellness journey" loading="lazy">
+          </div>
+          <aside class="quote-card">
+            <p>"The goal is simple: help people feel lighter and more confident again."</p>
+            <span>Estelita</span>
+          </aside>
         </div>
       </div>
     </section>
 
-    <section class="section section-muted" id="coach">
-      <div class="container split reverse">
-        <div class="story-copy reveal">
-          <p class="eyebrow">About Your Coach</p>
-          <h2>Guidance from someone who understands your journey</h2>
+    <section class="section section-accent" id="coach">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow eyebrow-dark">How Support Works</p>
+          <h2>A simple path from first message to first results</h2>
           <p>
-            My name is Estelita, a health coach who helps people restore their confidence and improve their health by addressing bloated stomach and digestive discomfort through the C9 program.
-          </p>
-          <p>
-            This approach is built on empathy, encouragement, and practical steps you can follow with support.
+            Real support is not about pressure. It is about listening well, creating clarity, and helping you stay steady enough to see progress.
           </p>
         </div>
-        <div class="story-image reveal">
-          <img src="img/img1.jpg" alt="Estelita coaching and healthy lifestyle">
+
+        <div class="process-grid">
+          <article class="process-card reveal">
+            <span class="step-badge">01</span>
+            <h3>Share your goals</h3>
+            <p>
+              The first step is an honest conversation about what you are feeling now and what you want to change.
+            </p>
+          </article>
+          <article class="process-card reveal">
+            <span class="step-badge">02</span>
+            <h3>Begin the C9 reset</h3>
+            <p>
+              A clear 9-day structure helps remove guesswork so you can begin with more focus, intention, and confidence.
+            </p>
+          </article>
+          <article class="process-card reveal">
+            <span class="step-badge">03</span>
+            <h3>Stay supported</h3>
+            <p>
+              Lasting change feels more manageable when you have encouragement, accountability, and someone who wants you to keep going.
+            </p>
+          </article>
         </div>
       </div>
     </section>
@@ -144,24 +189,41 @@
     <section class="section" id="c9">
       <div class="container">
         <div class="product-feature reveal">
-          <div class="product-media">
-            <img src="img/logo.webp" alt="C9 product logo">
-          </div>
           <div class="product-copy">
             <p class="eyebrow">Featured Program</p>
             <h2>C9 Program</h2>
             <p class="lead">
-              C9 is a nutritional RESET program designed to support the body's natural detox and renew the body, especially the digestive system.
+              A guided nutritional reset designed to support digestive wellness, energy, and a stronger daily routine.
             </p>
-            <p>
-              If you are ready to start fresh with guided support, C9 can be your first step toward lighter days, better energy, and renewed confidence.
-            </p>
+
+            <div class="program-pillars">
+              <article class="pillar-card">
+                <strong>Reset your routine</strong>
+                <p>Start with clarity.</p>
+              </article>
+              <article class="pillar-card">
+                <strong>Support digestive comfort</strong>
+                <p>Feel lighter.</p>
+              </article>
+              <article class="pillar-card">
+                <strong>Build confidence again</strong>
+                <p>Feel more like yourself.</p>
+              </article>
+            </div>
+
             <div class="cta-row">
               <a href="#contact" class="btn">Get Started with C9</a>
-              <a href="#contact" class="btn btn-outline">Ask About C9</a>
-              <a href="#contact" class="btn btn-ghost">Join the Program</a>
+              <a href="https://thealoeveraco.shop/BiwySlsi" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">View Product Details</a>
             </div>
             <p class="small-note">Wellness support program. Individual results may vary.</p>
+          </div>
+
+          <div class="product-media">
+            <img src="img/c9.jpg" alt="C9 nutritional reset package" loading="lazy">
+            <div class="media-note">
+              <strong>A clear first step</strong>
+              <span>Structured support for adults who want a practical wellness reset.</span>
+            </div>
           </div>
         </div>
       </div>
@@ -170,41 +232,38 @@
     <section class="section section-muted" id="benefits">
       <div class="container">
         <div class="section-head reveal">
-          <p class="eyebrow">Possible Benefits</p>
-          <h2>What participants often appreciate in their journey</h2>
+          <p class="eyebrow">Potential Benefits</p>
+          <h2>What people often appreciate most</h2>
+          <p>
+            The most meaningful changes are often simple at first: more comfort, more ease, and a stronger sense of control in daily life.
+          </p>
         </div>
-        <div class="benefits-grid">
-          <article class="benefit-card reveal"><span>&#10003;</span>Reduced bloating</article>
-          <article class="benefit-card reveal"><span>&#10003;</span>Better digestion</article>
-          <article class="benefit-card reveal"><span>&#10003;</span>Increased energy</article>
-          <article class="benefit-card reveal"><span>&#10003;</span>Weight management</article>
-          <article class="benefit-card reveal"><span>&#10003;</span>Renewed confidence</article>
-        </div>
-      </div>
-    </section>
 
-    <section class="section" id="for-you">
-      <div class="container">
-        <div class="section-head reveal">
-          <p class="eyebrow">Who This Is For</p>
-          <h2>This program is perfect for people who</h2>
-        </div>
-        <div class="for-grid">
-          <article class="for-card reveal">
-            <h3>Feel bloated most of the time</h3>
-            <p>You want real support to feel lighter and more comfortable day to day.</p>
+        <div class="benefits-grid">
+          <article class="benefit-card reveal">
+            <span>01</span>
+            <strong>Reduced bloating</strong>
+            <p>When heaviness begins to ease, daily routines often feel lighter and more comfortable.</p>
           </article>
-          <article class="for-card reveal">
-            <h3>Want to reset their body</h3>
-            <p>You are looking for a structured and motivating way to start over.</p>
+          <article class="benefit-card reveal">
+            <span>02</span>
+            <strong>Better digestion</strong>
+            <p>Improved digestive comfort can bring a steadier and calmer rhythm to the day.</p>
           </article>
-          <article class="for-card reveal">
-            <h3>Want confidence and health back</h3>
-            <p>You want to feel better in your body, your clothes, and your routine.</p>
+          <article class="benefit-card reveal">
+            <span>03</span>
+            <strong>Renewed energy</strong>
+            <p>Feeling lighter can support clearer focus, better movement, and stronger daily momentum.</p>
           </article>
-          <article class="for-card reveal">
-            <h3>Need guidance from shared experience</h3>
-            <p>You want help from someone who has personally walked this journey.</p>
+          <article class="benefit-card reveal">
+            <span>04</span>
+            <strong>Stronger habits</strong>
+            <p>Simple structure can help healthy choices feel more natural and easier to maintain.</p>
+          </article>
+          <article class="benefit-card reveal">
+            <span>05</span>
+            <strong>Greater confidence</strong>
+            <p>As physical comfort improves, many people begin to feel more like themselves again.</p>
           </article>
         </div>
       </div>
@@ -213,17 +272,15 @@
     <section class="section section-muted" id="transformation">
       <div class="container">
         <div class="section-head reveal">
-          <p class="eyebrow">Transformation Journey</p>
-          <h2>From discomfort and frustration to confidence, balance, and renewed energy.</h2>
-          <p>
-            Every journey is personal. With support and consistency, many people feel stronger, lighter, and more positive in their own bodies.
-          </p>
+          <p class="eyebrow">Real Results</p>
+          <h2>Visible progress starts with a simple first step</h2>
         </div>
+
         <div class="gallery">
-          <img class="reveal" src="img/img7.jpg" alt="Women's body confidence transformation">
-          <img class="reveal" src="img/img5.jpg" alt="Men's confidence transformation">
-          <img class="reveal" src="img/img6.jpg" alt="Women's wellness transformation">
-          <img class="reveal" src="img/img2.jpg" alt="Men's healthy lifestyle transformation">
+          <img class="reveal" src="img/img7.jpg" alt="Women's body confidence transformation" loading="lazy">
+          <img class="reveal" src="img/img5.jpg" alt="Men's confidence transformation" loading="lazy">
+          <img class="reveal" src="img/img6.jpg" alt="Women's wellness transformation" loading="lazy">
+          <img class="reveal" src="img/img2.jpg" alt="Men's healthy lifestyle transformation" loading="lazy">
         </div>
       </div>
     </section>
@@ -232,8 +289,9 @@
       <div class="container">
         <div class="section-head reveal">
           <p class="eyebrow">Testimonials</p>
-          <h2>Real voices from men and women on their wellness journey</h2>
+          <h2>What clients say</h2>
         </div>
+
         <div class="testimonial-grid">
           <article class="testimonial-card reveal">
             <p>"I feel much less bloated and more comfortable in my clothes. I finally feel like myself again."</p>
@@ -256,26 +314,24 @@
     </section>
 
     <section class="section cta-section" id="start">
-      <div class="container cta-panel reveal">
-        <h2>Ready to transform your health and confidence?</h2>
-        <p>
-          Send me a message today and I will guide you step by step through the C9 program.
-        </p>
+      <div class="container cta-band reveal">
+        <div>
+          <p class="eyebrow eyebrow-dark">Ready When You Are</p>
+          <h2>Take the next step toward a lighter routine</h2>
+        </div>
         <div class="cta-row centered">
-          <a href="#contact" class="btn btn-outline">Start Your Reset</a>
-          <a href="#contact" class="btn btn-ghost">Join the C9 Program</a>
+          <a href="#contact" class="btn btn-light">Start Your Reset</a>
+          <a href="https://thealoeveraco.shop/BiwySlsi" class="btn btn-secondary btn-light-outline" target="_blank" rel="noopener noreferrer">Shop the Program</a>
         </div>
       </div>
     </section>
 
     <section class="section section-muted" id="contact">
-      <div class="container contact-wrap">
+      <div class="container contact-layout">
         <div class="contact-copy reveal">
           <p class="eyebrow">Contact Estelita</p>
-          <h2>Let's begin your wellness reset</h2>
-          <p>
-            Share your goals and current challenges. You will receive warm, step-by-step support tailored to your journey.
-          </p>
+          <h2>Choose the easiest way to reach out</h2>
+
           <ul class="contact-list">
             <li>
               <span class="contact-icon" aria-hidden="true">
@@ -317,6 +373,15 @@
           </ul>
         </div>
 
+        <aside class="contact-card reveal">
+          <p class="eyebrow">Next Step</p>
+          <h3>Send a quick message to get started</h3>
+          <div class="contact-actions">
+            <a href="mailto:estellitarebarbosa@yahoo.com" class="btn">Email Estelita</a>
+            <a href="https://wa.me/970552590892" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">Open WhatsApp</a>
+          </div>
+          <p class="small-note">Messenger and phone are also available.</p>
+        </aside>
       </div>
     </section>
   </main>
@@ -326,22 +391,25 @@
       <div>
         <a href="#top" class="brand footer-brand">
           <img src="img/logo.webp" alt="C9 logo" class="brand-logo">
-          <span>BYEBYEBLOAT.COM</span>
+          <div class="brand-copy">
+            <span>BYEBYEBLOAT.COM</span>
+            <small>C9 Wellness Support</small>
+          </div>
         </a>
-        <p>SAY GOODBYE TO BLOATING AND HELLO TO CONFIDENCE.</p>
+        <p>Simple support for a lighter, more confident wellness reset.</p>
       </div>
       <div>
         <h3>Quick Links</h3>
         <a href="#story">About Estelita</a>
+        <a href="#coach">How It Works</a>
         <a href="#c9">C9 Program</a>
-        <a href="#benefits">Benefits</a>
         <a href="#contact">Contact</a>
       </div>
       <div>
         <h3>Contact</h3>
         <p>estellitarebarbosa@yahoo.com</p>
         <p>+970 552 590 892</p>
-        <p>Messenger / WhatsApp available</p>
+        <p>Messenger and WhatsApp available</p>
       </div>
     </div>
     <div class="container footer-bottom">
